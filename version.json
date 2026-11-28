@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/0livebobolive/fisch-macro/releases/download/v1.0.3/FischMac",
-  "sha256": "a9600b21f4142dbd5f040d38e3e6939d5cb3700256ffe9c3c6e4202e97f159ca",
-  "notes": ""
+  "version": "1.0.4",
+  "url": "https://github.com/0livebobolive/fisch-macro/releases/download/v1.0.4/FischMacro.exe",
+  "sha256": "34b1d85332c9c357a4f20fc7f477b24a3ba4b09f8f03b2957d98226f256b912c",
+  "notes": "Added a setting to fish only during Aurora"
 }
