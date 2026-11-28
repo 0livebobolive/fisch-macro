@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/0livebobolive/fisch-macro/releases/download/v1.0.0/FischMacro.exe",
-  "sha256": "da3bbd7911e248cb5fcbe6887b8e1f9be87e4e6eb60f8b93f3d32bee2e2d7f94",
-  "notes": "First release"
+  "version": "1.0.2",
+  "url": "https://github.com/0livebobolive/fisch-macro/releases/download/v1.0.2/FischMacro.exe",
+  "sha256": "6eed6eed9090b6fac813b982034c5c021f0b065d260ed7fd3cfe793d762f6eeb",
+  "notes": "Fixed the ruinous oath and improved overall fish minigame handling"
 }
