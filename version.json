@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/0livebobolive/fisch-macro/releases/download/v1.2.1/Rhythm.exe",
-  "sha256": "81e39ede76a49d549ae1b0ac16151fadea49da70aa42cd8bc82b20f2d44a63b2",
-  "notes": "Rods are now listed A-Z, faster recast on stuck casts, new weather & events checker, missed-fish checker, and a cleaner layout."
+  "version": "1.2.2",
+  "url": "https://github.com/0livebobolive/fisch-macro/releases/download/v1.2.2/Rhythm.exe",
+  "sha256": "52595ae564a2fac514ebba5c22b4b8128d4d918f6d58a6afc7829bc248ed9b56",
+  "notes": "Pinion's Aria now plays notes like a real player: follows the fish, slides under notes late, and keeps up as notes speed up."
 }
