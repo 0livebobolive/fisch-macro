@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "url": "https://github.com/0livebobolive/fisch-macro/releases/download/v1.2.2/Rhythm.exe",
-  "sha256": "52595ae564a2fac514ebba5c22b4b8128d4d918f6d58a6afc7829bc248ed9b56",
-  "notes": "Pinion's Aria now plays notes like a real player: follows the fish, slides under notes late, and keeps up as notes speed up."
+  "version": "1.2.3",
+  "url": "https://github.com/0livebobolive/fisch-macro/releases/download/v1.2.3/Rhythm.exe",
+  "sha256": "1ffdbf26ce957f355f20f23718cc747faa185e6e3c4ed3e7ba358576de7ea9b0",
+  "notes": "Pinion's Aria plays notes like a real player and no longer jumps left when the minigame starts. Faster recast after each catch."
 }
